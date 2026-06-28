@@ -107,7 +107,7 @@ export function SkillsSection() {
       <div className="relative mx-auto max-w-6xl px-5 sm:px-8">
         <ScrollReveal className="mx-auto max-w-2xl text-center">
           <p className="ag-eyebrow mb-4">Expertise</p>
-          <h2 className="text-4xl font-semibold tracking-tight md:text-5xl">
+          <h2 className="text-[clamp(2rem,4.5vw,3rem)] font-semibold tracking-tight">
             Tools I work with daily
           </h2>
           <p className="mt-4 text-base leading-relaxed text-white/45 md:text-lg">
@@ -130,7 +130,7 @@ export function SkillsSection() {
                 aria-selected={activeIndex === index}
                 onClick={() => setActiveIndex(index)}
                 className={cn(
-                  "relative rounded-full px-4 py-2 text-sm transition-colors duration-200",
+                  "relative min-h-11 rounded-full px-4 py-2.5 text-sm transition-colors duration-200",
                   activeIndex === index ? "text-white" : "text-white/45 hover:text-white/70"
                 )}
               >
@@ -169,8 +169,8 @@ export function SkillsSection() {
 
         <div className="mt-14 overflow-hidden border-t border-white/[0.08] pt-10 md:mt-16">
           <p className="ag-eyebrow mb-5 text-center">Also in the toolbox</p>
-          <div className="relative flex overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_12%,black_88%,transparent)]">
-            <div className="flex shrink-0 animate-marquee gap-3 pr-3">
+          <div className="relative overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_12%,black_88%,transparent)]">
+            <div className="flex w-max shrink-0 animate-marquee gap-3 pr-3">
               {[...allNames, ...allNames].map((name, i) => (
                 <span
                   key={`${name}-${i}`}

@@ -28,7 +28,7 @@ export function ProjectPreview({
       className={cn(
         "relative overflow-hidden bg-gradient-to-br",
         CATEGORY_GRADIENT[project.category],
-        featured ? "aspect-[21/9] sm:aspect-[2.4/1]" : "aspect-[16/10]"
+        featured ? "aspect-[16/10] sm:aspect-[2.4/1]" : "aspect-[16/10]"
       )}
     >
       {showImage ? (

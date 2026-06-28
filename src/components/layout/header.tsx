@@ -5,7 +5,7 @@ import Link from "next/link";
 import { Menu } from "lucide-react";
 import { motion, useMotionValue, useSpring, useTransform } from "motion/react";
 import { Button } from "@/components/ui/button";
-import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
+import { Sheet, SheetContent, SheetFooter, SheetTrigger } from "@/components/ui/sheet";
 import { Logo } from "@/components/layout/logo";
 import { NAV_ITEMS, getSiteConfig } from "@/lib/content";
 import { useActiveSection } from "@/hooks/use-active-section";
@@ -27,7 +27,7 @@ function NavLinks({
   const light = variant === "light";
 
   return (
-    <div className={cn("flex items-center gap-10", className)}>
+    <div className={cn("flex items-center gap-4 lg:gap-10", className)}>
       {NAV_ITEMS.map((item) => {
         const id = item.href.replace("#", "");
         const active = activeSection === id;
@@ -114,7 +114,7 @@ export function Header() {
   const onHero = reducedMotion ? !scrolled : false;
 
   return (
-    <header className="pointer-events-none fixed inset-x-0 top-0 z-50">
+    <header className="pointer-events-none fixed inset-x-0 top-0 z-50 overflow-x-clip">
       <motion.div
         className="pointer-events-auto mx-auto max-w-6xl"
         style={
@@ -172,7 +172,7 @@ export function Header() {
             )}
           </Link>
 
-          <nav className="relative hidden md:block">
+          <nav className="relative hidden lg:block">
             {reducedMotion ? (
               <NavLinks activeSection={activeSection} variant={onHero ? "light" : "dark"} />
             ) : (
@@ -221,14 +221,15 @@ export function Header() {
               )}
             </Link>
 
-            <div className="md:hidden">
+            <div className="lg:hidden">
               <Sheet open={open} onOpenChange={setOpen}>
                 <SheetTrigger
                   render={
                     <Button
                       variant="ghost"
-                      size="icon-sm"
+                      size="icon"
                       className={cn(
+                        "size-11 min-h-11 min-w-11",
                         reducedMotion && onHero && "text-white hover:bg-white/10",
                         !reducedMotion && "relative"
                       )}
@@ -255,22 +256,56 @@ export function Header() {
                     <Menu className="size-5" />
                   )}
                 </SheetTrigger>
-                <SheetContent side="right" className="border-border bg-background">
-                  <SheetHeader>
-                    <SheetTitle className="font-semibold">{site.name}</SheetTitle>
-                  </SheetHeader>
-                  <nav className="mt-6 flex flex-col gap-1">
-                    {NAV_ITEMS.map((item) => (
-                      <a
-                        key={item.href}
-                        href={item.href}
-                        onClick={() => setOpen(false)}
-                        className="rounded-sm px-3 py-2.5 text-sm text-muted-foreground hover:bg-muted hover:text-foreground"
-                      >
-                        {item.label}
-                      </a>
-                    ))}
+                <SheetContent
+                  side="right"
+                  showCloseButton
+                  className="flex w-[min(100vw,20rem)] flex-col gap-0 border-border bg-background p-0 sm:max-w-xs"
+                >
+                  <div className="border-b border-border px-6 pb-5 pt-7">
+                    <Logo name={site.name} variant="dark" />
+                    <p className="mt-2 text-sm text-muted-foreground">{site.title}</p>
+                    {site.location && (
+                      <p className="mt-1 text-xs text-muted-foreground/70">{site.location}</p>
+                    )}
+                  </div>
+
+                  <nav
+                    className="flex-1 overflow-y-auto px-4 py-5"
+                    aria-label="Mobile navigation"
+                  >
+                    <ul className="space-y-1">
+                      {NAV_ITEMS.map((item) => {
+                        const id = item.href.replace("#", "");
+                        const active = activeSection === id;
+                        return (
+                          <li key={item.href}>
+                            <a
+                              href={item.href}
+                              onClick={() => setOpen(false)}
+                              className={cn(
+                                "flex min-h-12 items-center rounded-xl px-4 text-[15px] font-medium transition-colors",
+                                active
+                                  ? "bg-indigo-500/10 text-indigo-600"
+                                  : "text-foreground/75 hover:bg-muted hover:text-foreground"
+                              )}
+                            >
+                              {item.label}
+                            </a>
+                          </li>
+                        );
+                      })}
+                    </ul>
                   </nav>
+
+                  <SheetFooter className="mt-auto border-t border-border bg-muted/30 p-4">
+                    <a
+                      href="#contact"
+                      onClick={() => setOpen(false)}
+                      className="btn-primary flex min-h-12 w-full items-center justify-center text-sm"
+                    >
+                      Get in touch
+                    </a>
+                  </SheetFooter>
                 </SheetContent>
               </Sheet>
             </div>

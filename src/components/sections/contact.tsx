@@ -134,7 +134,7 @@ export function ContactSection() {
                 <button
                   type="button"
                   onClick={() => copy(site.email)}
-                  className="flex size-9 shrink-0 items-center justify-center rounded-xl border border-white/[0.08] bg-white/[0.04] text-white/45 transition-colors hover:text-white"
+                  className="flex size-11 shrink-0 items-center justify-center rounded-xl border border-white/[0.08] bg-white/[0.04] text-white/45 transition-colors hover:text-white"
                   aria-label={copied ? "Email copied" : "Copy email address"}
                 >
                   {copied ? <Check className="size-4 text-emerald-400" /> : <Copy className="size-4" />}

@@ -59,7 +59,7 @@ export function AnimatedStat({
       className="text-center"
     >
       <p className="text-2xl font-medium tabular-nums text-white md:text-3xl">{display}</p>
-      <p className="mt-1 text-[10px] tracking-wide text-white/35 uppercase">{label}</p>
+      <p className="mt-1 text-[11px] tracking-wide text-white/35 uppercase sm:text-xs">{label}</p>
     </motion.div>
   );
 }

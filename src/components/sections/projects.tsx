@@ -62,11 +62,11 @@ function ProjectCard({
       )}
 
       <div className={cn("flex flex-1 flex-col", featured ? "p-6 sm:p-8" : "p-5 sm:p-6")}>
-        <div className="flex items-start justify-between gap-4">
+        <div className="flex min-w-0 items-start justify-between gap-4">
           <h3
             className={cn(
-              "font-semibold tracking-tight text-foreground transition-colors group-hover:text-indigo-600",
-              featured ? "text-2xl md:text-3xl" : "text-lg md:text-xl"
+              "min-w-0 font-semibold tracking-tight text-foreground transition-colors group-hover:text-indigo-600",
+              featured ? "line-clamp-2 text-xl sm:text-2xl md:text-3xl" : "text-lg md:text-xl"
             )}
           >
             {project.title}
@@ -153,7 +153,7 @@ export function ProjectsSection() {
       <div className="relative mx-auto max-w-6xl px-5 sm:px-8">
         <ScrollReveal className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <p className="text-xs font-medium tracking-[0.4em] text-muted-foreground uppercase">
+            <p className="text-xs font-medium tracking-[0.2em] text-muted-foreground uppercase sm:tracking-[0.4em]">
               Portfolio
             </p>
             <h2 className="mt-4 text-[clamp(2rem,4.5vw,3rem)] font-semibold leading-[1.08] tracking-[-0.03em] text-foreground">
@@ -182,7 +182,7 @@ export function ProjectsSection() {
                 aria-selected={filter === id}
                 onClick={() => setFilter(id)}
                 className={cn(
-                  "relative rounded-full px-4 py-2 text-sm transition-colors duration-200",
+                  "relative min-h-11 rounded-full px-4 py-2.5 text-sm transition-colors duration-200",
                   filter === id ? "text-foreground" : "text-muted-foreground hover:text-foreground"
                 )}
               >

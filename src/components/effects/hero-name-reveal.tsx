@@ -1,13 +1,24 @@
 "use client";
 
 import { motion } from "motion/react";
+import { useMediaQuery } from "@/hooks/use-media-query";
 import { useReducedMotion } from "@/hooks/use-reduced-motion";
 
 export function HeroNameReveal({ name }: { name: string }) {
   const reducedMotion = useReducedMotion();
+  const isMobile = useMediaQuery("(max-width: 639px)");
 
-  if (reducedMotion) {
-    return <span className="ag-hero-name block">{name}</span>;
+  if (reducedMotion || isMobile) {
+    return (
+      <motion.span
+        className="ag-hero-name block"
+        initial={reducedMotion ? false : { opacity: 0, y: 24 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.85, delay: 0.38, ease: [0.16, 1, 0.3, 1] }}
+      >
+        {name}
+      </motion.span>
+    );
   }
 
   return (
@@ -24,7 +35,7 @@ export function HeroNameReveal({ name }: { name: string }) {
             ease: [0.16, 1, 0.3, 1],
           }}
         >
-          {char}
+          {char === " " ? "\u00A0" : char}
         </motion.span>
       ))}
     </span>

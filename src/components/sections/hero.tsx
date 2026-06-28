@@ -65,7 +65,7 @@ export function HeroSection() {
 
         <h1 className="flex flex-col items-center">
           <LineReveal delay={0.18}>
-            <span className="mb-3 block text-xs font-medium tracking-[0.45em] text-white/45 uppercase md:mb-4 md:text-sm">
+            <span className="mb-3 block text-xs font-medium tracking-[0.25em] text-white/45 uppercase sm:tracking-[0.45em] md:mb-4 md:text-sm">
               I am
             </span>
           </LineReveal>
@@ -113,8 +113,8 @@ export function HeroSection() {
           </div>
         </LineReveal>
 
-        <div className="hero-stats-panel relative mx-auto mt-16 max-w-xl overflow-hidden rounded-2xl px-6 py-8 md:grid md:grid-cols-4 md:gap-4">
-          <div className="grid grid-cols-2 gap-6 md:contents">
+        <div className="hero-stats-panel relative mx-auto mt-16 max-w-xl overflow-hidden rounded-2xl px-5 py-7 sm:px-6 sm:py-8 md:grid md:grid-cols-4 md:gap-4">
+          <div className="grid grid-cols-2 gap-5 sm:gap-6 md:contents">
             {stats.map((stat, i) => (
               <AnimatedStat
                 key={stat.label}

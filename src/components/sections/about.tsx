@@ -17,7 +17,7 @@ export function AboutSection() {
         <div className="grid gap-14 lg:grid-cols-2 lg:gap-20 lg:items-start">
           <div>
             <ScrollReveal>
-              <p className="text-xs font-medium tracking-[0.4em] text-muted-foreground uppercase">
+              <p className="text-xs font-medium tracking-[0.2em] text-muted-foreground uppercase sm:tracking-[0.4em]">
                 {content.eyebrow}
               </p>
               <h2 className="mt-4 text-[clamp(2rem,4.5vw,3rem)] font-semibold leading-[1.08] tracking-[-0.03em] text-foreground">
