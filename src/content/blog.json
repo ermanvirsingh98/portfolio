@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "nextjs-16-portfolio",
+    "title": "Building a Modern Portfolio with Next.js 16",
+    "excerpt": "How to leverage App Router, Tailwind v4, and Motion for a stunning developer portfolio.",
+    "date": "2025-11-15",
+    "readTime": "8 min",
+    "tags": ["Next.js", "Tailwind CSS", "Portfolio"]
+  },
+  {
+    "slug": "react-server-components",
+    "title": "React Server Components: A Practical Guide",
+    "excerpt": "Understanding when and how to use RSC in your Next.js applications.",
+    "date": "2025-09-20",
+    "readTime": "12 min",
+    "tags": ["React", "Next.js", "RSC"]
+  },
+  {
+    "slug": "typescript-patterns",
+    "title": "Advanced TypeScript Patterns for React",
+    "excerpt": "Generics, discriminated unions, and type-safe API clients in production code.",
+    "date": "2025-07-08",
+    "readTime": "10 min",
+    "tags": ["TypeScript", "React"]
+  }
+]

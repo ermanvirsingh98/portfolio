@@ -1,0 +1,18 @@
+{
+  "name": "Manvir Singh",
+  "title": "Full Stack Developer",
+  "tagline": "Full-stack developer building fast, accessible web experiences with React, Next.js, and modern tooling.",
+  "email": "er.manvirsingh98@gmail.com",
+  "location": "Dallas, Texas",
+  "available": true,
+  "url": "https://manvir.dev",
+  "calendlyUrl": "",
+  "showBlog": true,
+  "resumeUrl": "/resume.pdf",
+  "socials": {
+    "github": "https://github.com",
+    "linkedin": "https://www.linkedin.com/in/manvirsingh98/",
+    "twitter": "https://twitter.com",
+    "devto": "https://dev.to"
+  }
+}

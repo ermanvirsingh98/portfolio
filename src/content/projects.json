@@ -1,0 +1,77 @@
+[
+  {
+    "id": "devflow",
+    "title": "DevFlow",
+    "description": "A developer productivity platform with real-time collaboration, AI-assisted code review, and integrated CI/CD dashboards.",
+    "longDescription": "DevFlow is a full-stack SaaS platform built for engineering teams who want to streamline their development workflow. It features real-time collaborative editing, AI-powered code review suggestions, and deep integrations with GitHub, GitLab, and popular CI/CD tools.\n\nBuilt with Next.js 16, PostgreSQL, and WebSockets for real-time features. The platform serves 5,000+ developers with 99.9% uptime.",
+    "tags": ["Next.js", "TypeScript", "PostgreSQL", "WebSockets", "Tailwind CSS"],
+    "image": "/projects/devflow.jpg",
+    "liveUrl": "https://example.com",
+    "repoUrl": "https://github.com",
+    "featured": true,
+    "year": 2025,
+    "category": "web",
+    "type": "professional"
+  },
+  {
+    "id": "taskpulse",
+    "title": "TaskPulse",
+    "description": "Minimalist task management app with offline-first sync and beautiful kanban boards.",
+    "tags": ["React", "IndexedDB", "PWA"],
+    "image": "/projects/taskpulse.jpg",
+    "liveUrl": "https://example.com",
+    "repoUrl": "https://github.com",
+    "featured": false,
+    "year": 2024,
+    "category": "web",
+    "type": "personal"
+  },
+  {
+    "id": "fittrack",
+    "title": "FitTrack Mobile",
+    "description": "Cross-platform fitness tracker with workout plans, progress analytics, and Apple Health integration.",
+    "tags": ["React Native", "Expo", "HealthKit"],
+    "image": "/projects/fittrack.jpg",
+    "liveUrl": "https://example.com",
+    "featured": false,
+    "year": 2024,
+    "category": "mobile",
+    "type": "personal"
+  },
+  {
+    "id": "ui-kit",
+    "title": "Nova UI Kit",
+    "description": "Open-source component library with 50+ accessible, themeable React components.",
+    "tags": ["React", "Storybook", "Accessibility"],
+    "image": "/projects/ui-kit.jpg",
+    "repoUrl": "https://github.com",
+    "featured": false,
+    "year": 2023,
+    "category": "oss",
+    "type": "personal"
+  },
+  {
+    "id": "analytics-hub",
+    "title": "Analytics Hub",
+    "description": "Real-time analytics dashboard for e-commerce with custom event tracking and funnel visualization.",
+    "tags": ["Next.js", "ClickHouse", "D3.js"],
+    "image": "/projects/analytics-hub.jpg",
+    "liveUrl": "https://example.com",
+    "featured": false,
+    "year": 2023,
+    "category": "web",
+    "type": "professional"
+  },
+  {
+    "id": "chatapi",
+    "title": "ChatAPI SDK",
+    "description": "Lightweight TypeScript SDK for building real-time chat features with typing indicators and presence.",
+    "tags": ["TypeScript", "WebSockets", "Open Source"],
+    "image": "/projects/chatapi.jpg",
+    "repoUrl": "https://github.com",
+    "featured": false,
+    "year": 2025,
+    "category": "oss",
+    "type": "personal"
+  }
+]

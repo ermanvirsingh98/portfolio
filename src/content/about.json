@@ -1,0 +1,17 @@
+{
+  "eyebrow": "About",
+  "headline": "I build digital products with",
+  "headlineAccent": "precision & care",
+  "intro": "Full-stack developer based in Dallas, Texas. I help teams ship polished web apps — from UI and APIs to CMS integrations and deployment.",
+  "lead": "With 8+ years in the industry, I turn complex requirements into products that are fast, accessible, and built to last.",
+  "paragraphs": [
+    "My day-to-day stack is React, Next.js, TypeScript, and Node.js — styled with Tailwind CSS and shadcn/ui, with Contentful when projects need a flexible headless CMS.",
+    "I've contributed to 15+ company projects across greenfield builds, redesigns, and platform work. I focus on clear architecture, strong UX, and code that the next developer can pick up without friction."
+  ],
+  "pillars": [
+    { "label": "Frontend", "detail": "React & Next.js" },
+    { "label": "Full-stack", "detail": "UI to production APIs" },
+    { "label": "CMS", "detail": "Contentful integrations" },
+    { "label": "Quality", "detail": "Performance & a11y" }
+  ]
+}

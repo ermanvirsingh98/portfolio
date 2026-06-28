@@ -1,0 +1,39 @@
+[
+  {
+    "category": "Frontend",
+    "items": [
+      { "name": "JavaScript", "icon": "javascript", "level": 92 },
+      { "name": "React.js", "icon": "react", "level": 95 },
+      { "name": "Next.js", "icon": "nextjs", "level": 92 },
+      { "name": "TypeScript", "icon": "typescript", "level": 90 },
+      { "name": "Tailwind CSS", "icon": "tailwind", "level": 95 },
+      { "name": "shadcn/ui", "icon": "shadcn", "level": 88 },
+      { "name": "Framer Motion", "icon": "framer", "level": 85 },
+      { "name": "Redux", "icon": "redux", "level": 85 },
+      { "name": "SCSS", "icon": "scss", "level": 88 },
+      { "name": "Storybook", "icon": "storybook", "level": 82 }
+    ]
+  },
+  {
+    "category": "Backend & CMS",
+    "items": [
+      { "name": "Node.js", "icon": "nodejs", "level": 88 },
+      { "name": "Contentful", "icon": "contentful", "level": 86 },
+      { "name": "GraphQL", "icon": "graphql", "level": 80 },
+      { "name": "SQL", "icon": "sql", "level": 78 },
+      { "name": "PostgreSQL", "icon": "postgresql", "level": 50 },
+      { "name": "ASP.NET", "icon": "dotnet", "levelLabel": "Beginner" }
+    ]
+  },
+  {
+    "category": "DevOps & Cloud",
+    "items": [
+      { "name": "Docker", "icon": "docker", "level": 82 },
+      { "name": "AWS", "icon": "aws", "level": 78 },
+      { "name": "Netlify", "icon": "netlify", "level": 84 },
+      { "name": "CI/CD Pipelines", "icon": "cicd", "level": 85 },
+      { "name": "Vercel", "icon": "vercel", "level": 90 },
+      { "name": "AWS Amplify", "icon": "amplify", "level": 75 }
+    ]
+  }
+]

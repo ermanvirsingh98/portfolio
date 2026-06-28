@@ -1,0 +1,73 @@
+[
+  {
+    "id": "sunwing",
+    "company": "Sunwing / Vacation Express",
+    "role": "Senior Front-End / Full Stack Engineer",
+    "start": "Nov 2021",
+    "end": "Present",
+    "description": [
+      "Rebuilt and optimized major travel platforms (Sunwing.ca, WestJetVacations.com, SellOffVacations.com) for performance and scale across thousands of daily users.",
+      "Developed brand-specific booking paths that improved UX and drove a 30% increase in booking conversions.",
+      "Built an AI-powered travel assistant with OpenAI, boosting user engagement by 25%.",
+      "Designed a reusable React component library and custom Contentful dashboard with Node.js APIs, migration scripts, and reporting tools.",
+      "Implemented caching, lazy loading, and performance optimizations, reducing page load times by up to 35%.",
+      "Migrated sites from Angular to modern stacks and partnered with architecture, UX, backend, and DevOps teams; awarded MVP of the Year."
+    ],
+    "tech": ["React.js", "Next.js", "TypeScript", "Node.js", "Contentful", "GraphQL", "OpenAI API", "CI/CD"]
+  },
+  {
+    "id": "stratly",
+    "company": "Stratly",
+    "role": "Senior Software Engineer",
+    "start": "Apr 2021",
+    "end": "Sep 2025",
+    "description": [
+      "Built a scalable charity dashboard from scratch with multi-organization content management and operations tooling.",
+      "Developed multi-chapter features and a dynamic form builder using React.js, Next.js, React Query, and Node.js.",
+      "Migrated forms to React Hook Form, improving validation and reliability across multiple workflows.",
+      "Designed Node.js REST APIs, migration scripts, and custom Contentful apps to automate data workflows.",
+      "Established CI/CD pipelines on Azure DevOps and ran POCs to validate new features and integrations."
+    ],
+    "tech": ["React.js", "Next.js", "React Query", "Node.js", "Contentful", "React Hook Form", "Azure DevOps"]
+  },
+  {
+    "id": "pshsa",
+    "company": "PSHSA",
+    "role": "Full Stack Web Developer",
+    "start": "Nov 2018",
+    "end": "Nov 2021",
+    "description": [
+      "Managed 5+ scalable web applications using the MERN stack and Apostrophe CMS, increasing website traffic by 30%.",
+      "Developed responsive, mobile-first interfaces with React.js and Sass/SCSS preprocessors.",
+      "Optimized performance, load times, and WCAG accessibility compliance across production sites.",
+      "Collaborated with designers and backend developers to deliver maintainable full-stack applications."
+    ],
+    "tech": ["React.js", "Node.js", "MongoDB", "Apostrophe CMS", "SCSS", "WCAG"]
+  },
+  {
+    "id": "logific",
+    "company": "Logific Inc",
+    "role": "Front-End Developer (Contract)",
+    "start": "Sep 2018",
+    "end": "Nov 2018",
+    "description": [
+      "Developed dynamic, responsive web applications using React.js, Angular, and Bootstrap across desktop, tablet, and mobile.",
+      "Implemented Sass/SCSS workflows, media queries, and reusable components for maintainable front-end layouts.",
+      "Collaborated with designers and backend developers on accessible, cross-browser compatible solutions."
+    ],
+    "tech": ["React.js", "Angular", "Bootstrap", "Sass", "JavaScript"]
+  },
+  {
+    "id": "mike-agency",
+    "company": "Mike Agency",
+    "role": "Full Stack Web Developer",
+    "start": "Feb 2018",
+    "end": "Jul 2018",
+    "description": [
+      "Translated UX wireframes into responsive features using HTML5, CSS3, Bootstrap, JavaScript, jQuery, Ajax, and React.js.",
+      "Built and maintained WordPress websites with customized child themes aligned to client branding.",
+      "Led full-stack website launches with cross-browser testing, debugging, and performance optimization."
+    ],
+    "tech": ["React.js", "WordPress", "Bootstrap", "jQuery", "HTML5", "CSS3"]
+  }
+]
