@@ -93,10 +93,10 @@
     @apply border-border outline-ring/50;
   }
   html {
-    @apply font-sans antialiased;
+    @apply overflow-x-clip font-sans antialiased;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply overflow-x-clip bg-background text-foreground;
   }
   ::selection {
     background: oklch(0.62 0.09 75 / 25%);
@@ -137,7 +137,7 @@
 }
 
 @utility ag-hero-name {
-  @apply text-[clamp(3rem,10vw,5.75rem)] font-semibold leading-[0.95] tracking-[-0.03em] text-white;
+  @apply max-w-full text-[clamp(2.25rem,10vw,5.75rem)] font-semibold leading-[0.95] tracking-[-0.03em] text-white;
   text-shadow:
     0 0 40px rgba(129, 140, 248, 0.4),
     0 0 80px rgba(99, 102, 241, 0.2);

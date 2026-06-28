@@ -16,6 +16,7 @@ import { LinkedInIcon } from "@/components/shared/social-icons";
 import { getSiteConfig, getTestimonials } from "@/lib/content";
 import type { Testimonial } from "@/lib/types";
 import { useReducedMotion } from "@/hooks/use-reduced-motion";
+import { useMediaQuery } from "@/hooks/use-media-query";
 import { cn } from "@/lib/utils";
 
 function AuthorAvatar({
@@ -67,7 +68,7 @@ function FeaturedTestimonial({ testimonial }: { testimonial: Testimonial }) {
           aria-hidden
         />
 
-        <div className="relative p-8 sm:p-10 md:p-12">
+        <div className="relative p-6 sm:p-10 md:p-12">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <span className="inline-flex items-center gap-1.5 rounded-full border border-[#0A66C2]/20 bg-[#0A66C2]/[0.07] px-3 py-1 text-[10px] font-medium tracking-wide text-[#0A66C2] uppercase">
               <LinkedInIcon className="size-3" />
@@ -174,10 +175,11 @@ function TestimonialsMarquee({
   onSelect: (testimonial: Testimonial) => void;
 }) {
   const reducedMotion = useReducedMotion();
+  const isDesktop = useMediaQuery("(min-width: 768px)");
 
   const autoScrollPlugin = useMemo(
     () =>
-      reducedMotion
+      reducedMotion || !isDesktop
         ? undefined
         : AutoScroll({
             speed: 0.8,
@@ -188,7 +190,7 @@ function TestimonialsMarquee({
             stopOnInteraction: true,
             stopOnMouseEnter: true,
           }),
-    [reducedMotion]
+    [reducedMotion, isDesktop]
   );
 
   if (items.length === 0) return null;
@@ -222,11 +224,11 @@ function TestimonialsMarquee({
           plugins={autoScrollPlugin ? [autoScrollPlugin] : undefined}
           className="w-full"
         >
-          <CarouselContent data-lenis-prevent className="-ml-4">
+          <CarouselContent data-lenis-prevent className="-ml-4 scroll-pl-5">
             {items.map((t) => (
               <CarouselItem
                 key={t.id}
-                className="basis-[78%] pl-4 sm:basis-[48%] lg:basis-[32%]"
+                className="basis-[85%] pl-4 sm:basis-[48%] lg:basis-[32%]"
               >
                 <MarqueeCard
                   testimonial={t}
@@ -294,7 +296,7 @@ export function TestimonialsSection() {
       <div className="relative mx-auto max-w-6xl px-5 sm:px-8">
         <ScrollReveal className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <p className="text-xs font-medium tracking-[0.4em] text-muted-foreground uppercase">
+            <p className="text-xs font-medium tracking-[0.2em] text-muted-foreground uppercase sm:tracking-[0.4em]">
               Testimonials
             </p>
             <h2 className="mt-4 text-[clamp(2rem,4.5vw,3rem)] font-semibold leading-[1.08] tracking-[-0.03em] text-foreground">

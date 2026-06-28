@@ -46,11 +46,11 @@ export function BackToTop() {
           onClick={scrollToTop}
           aria-label="Back to top"
           className={cn(
-            "fixed right-5 bottom-6 z-50 flex size-11 items-center justify-center rounded-full",
+            "fixed right-[max(1.25rem,env(safe-area-inset-right))] bottom-[max(1.5rem,env(safe-area-inset-bottom))] z-50 flex size-11 items-center justify-center rounded-full",
             "border border-white/[0.12] bg-[#07070f]/90 text-white/70 shadow-[0_8px_32px_rgba(0,0,0,0.35)] backdrop-blur-md",
             "transition-colors duration-300 hover:border-white/20 hover:bg-[#07070f] hover:text-white",
             "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500/50 focus-visible:ring-offset-2 focus-visible:ring-offset-background",
-            "sm:right-8 sm:bottom-8 sm:size-12"
+            "sm:right-[max(2rem,env(safe-area-inset-right))] sm:bottom-[max(2rem,env(safe-area-inset-bottom))] sm:size-12"
           )}
         >
           <ArrowUp className="size-4 sm:size-[1.125rem]" strokeWidth={2} />

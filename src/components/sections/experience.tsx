@@ -135,13 +135,15 @@ function ExperienceItem({
         <div className="ag-glass ag-glass-hover rounded-2xl border border-white/[0.06] p-6 sm:p-8">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
             <div className="min-w-0">
-              <p className="font-mono text-xs font-medium text-blue-300/75">
-                {startLabel}
-                <span className="text-white/25"> — </span>
-                <span className={current ? "text-blue-300" : "text-white/45"}>
-                  {endLabel}
+              <p className="font-mono text-xs font-medium text-blue-300/75 flex flex-wrap gap-x-1">
+                <span>
+                  {startLabel}
+                  <span className="text-white/25"> — </span>
+                  <span className={current ? "text-blue-300" : "text-white/45"}>
+                    {endLabel}
+                  </span>
                 </span>
-                {duration && <span className="text-white/30"> · {duration}</span>}
+                {duration && <span className="text-white/30">· {duration}</span>}
               </p>
               <h3 className="mt-3 text-[clamp(1.2rem,2.5vw,1.55rem)] font-semibold leading-snug tracking-[-0.02em] text-white">
                 {job.role}

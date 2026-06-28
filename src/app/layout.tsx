@@ -46,7 +46,7 @@ export default function RootLayout({
         <SkipLink />
         <ThemeProvider>
           <SmoothScroll>
-            <div className="relative z-10 flex min-h-full flex-col">
+            <div className="relative z-10 flex min-h-full min-w-0 flex-col overflow-x-clip">
               <TooltipProvider>
                 <Header />
                 <main id="main-content" className="flex-1" tabIndex={-1}>
